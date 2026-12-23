@@ -1,5 +1,7 @@
 # Lakon
 
+**Buka demo:** https://yonaa.github.io/lakon/
+
 Demo audisi video. Tim casting membagikan satu tautan, aktor berlatih dan merekam di browser, lalu semua rekaman dinilai dengan kriteria yang sama. Gaya TB, gelap dan terang. Semua orang, produksi, dan naskah fiktif; naskahnya asli.
 
 - **Casting:** buat peran dan naskah, undang aktor, tonton, nilai 4 kriteria (1 sampai 5), beri keputusan, bandingkan. Nilai tim tersembunyi sampai kamu menilai.
