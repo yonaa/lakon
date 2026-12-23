@@ -1,7 +1,7 @@
 /* All people, productions and scripts here are invented for this demo. Scripts are original. */
 const PROJ = [
-  { id: 'p1', n: 'Rumah di Ujung Rel', k: 'Film panjang', d: 'Satu keluarga harus meninggalkan rumah mereka di tepi rel yang akan diaktifkan lagi.' },
-  { id: 'p2', n: 'Kantin Lantai Tiga', k: 'Serial web, 8 episode', d: 'Komedi tentang kantin kantor yang tahu semua rahasia karyawannya.' },
+  { id: 'p1', n: 'Rumah di Ujung Rel', k: 'Film panjang', g: 'Drama', d: 'Satu keluarga harus meninggalkan rumah mereka di tepi rel yang akan diaktifkan lagi.' },
+  { id: 'p2', n: 'Kantin Lantai Tiga', k: 'Serial web, 8 episode', g: 'Komedi', d: 'Komedi tentang kantin kantor yang tahu semua rahasia karyawannya.' },
 ];
 // line: [speaker ('' = the actor), text, feeling]
 const ROLES = [
