@@ -1,6 +1,8 @@
 # Lakon
 
-**Buka demo:** https://yonaa.github.io/lakon/
+Perkenalan: https://yonaa.github.io/lakon/
+
+Demo: https://yonaa.github.io/lakon/demo/
 
 Demo audisi video. Tim casting membagikan satu tautan, aktor berlatih dan merekam di browser, lalu semua rekaman dinilai dengan kriteria yang sama. Gaya TB, gelap dan terang. Semua orang, produksi, dan naskah fiktif; naskahnya asli.
 
@@ -10,4 +12,4 @@ Demo audisi video. Tim casting membagikan satu tautan, aktor berlatih dan mereka
 - **Privasi:** sisi aktor tidak bisa mencari aktor lain dan tidak melihat skor. Kamera baru bisa dinyalakan setelah izin dicentang.
 - **Batas demo:** tidak ada server. Video tetap di perangkat dan hilang saat halaman dimuat ulang. Tautan undangan adalah contoh. Wajah contoh adalah ilustrasi.
 
-`./build.sh` menggabungkan `src/` menjadi `index.html`. Uji: `node smoke.js` dan `node smoke-density.js` (atur `JSDOM_PATH`).
+`./build.sh` menggabungkan `src/` menjadi `demo/index.html`. Uji: `node smoke.js` dan `node smoke-density.js` (atur `JSDOM_PATH`).
