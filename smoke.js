@@ -21,6 +21,7 @@ const clean = n => { const m = $('#view').innerHTML.match(/.{40}(undefined|NaN|\
   for (const r of ['laras', 'darmo', 'tegar', 'nia', 'bima']) for (const p of ['', '/banding', '/naskah']) { await go('r/' + r + p); clean(r + p); }
   for (const x of st().s) { await go(`r/${x.r}/w/${x.id}`); clean(x.id); t(x.id + ' player', !!$('#pl')); }
   // scores hidden until you have scored
+  t('every waiting recording has a team score to reveal', st().s.filter(x => !x.rev.me && !x.st).every(x => Object.keys(x.rev).length));
   const id = st().s.find(x => x.r === 'laras' && x.rev.ratri && !x.rev.me && !x.st).id; await go('r/laras'); t('hidden notes stay hidden', !/belum sampai/.test(txt()) && /terbuka setelah kamu menilai/.test(txt())); t('score hidden in list', /Belum kamu nilai/.test($(`.sub[href$="${id}"]`).textContent)); await go('r/laras/w/' + id); t('team hidden', /terbuka setelah kamu/.test(txt()) && !/Cantik di kamera/.test(txt()));
   for (let i = 0; i < 4; i++) await click(`[data-act=rate][data-i="${i}"][data-v="4"]`); t('team open', /belum sampai/.test(txt())); t('scores saved', st().s.find(x => x.id === id).rev.me.s.join() === '4,4,4,4');
   await type('#note', '<b>coba</b>'); await click('[data-act=dec][data-k=ya]'); t('chosen', st().s.find(x => x.id === id).st === 'ya'); t('note escaped', !$('#side b b') && $('#note').value === '<b>coba</b>'); await click('[data-act=undo]'); t('undo choice', st().s.find(x => x.id === id).st === '');

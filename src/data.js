@@ -29,22 +29,22 @@ laras|Maya Kusumastuti|33|Bandung|Serial TV, peran pendukung|4.1|5|ya|Marahnya t
 laras|Intan Prameswari|26|Jakarta|Iklan, 6 kali|3.2|4||Cantik di kamera, emosinya belum sampai.|Bisa diarahkan.
 laras|Dhea Lestari|31|Surabaya|Teater, 8 tahun|4.3|4|mungkin|Sedikit terlalu besar untuk kamera.|Paling hidup di baris kelima.
 laras|Kirana Ayuningtyas|24|Semarang|Belum ada|2.6|3|tidak|Masih membaca.|
-laras|Putri Handayani|28|Malang|2 film pendek|3.7|2|||
-laras|Wulan Septiani|30|Jakarta|Pengisi suara, 4 tahun|3.9|1|||
-laras|Ajeng Pratiwi|27|Solo|Teater, 3 tahun|3.5|0|||
+laras|Putri Handayani|28|Malang|2 film pendek|3.7|2||Tenang di awal, naik di akhir. Menarik.|
+laras|Wulan Septiani|30|Jakarta|Pengisi suara, 4 tahun|3.9|1||Suaranya kuat, matanya belum ikut.|Enak didengar.
+laras|Ajeng Pratiwi|27|Solo|Teater, 3 tahun|3.5|0||Jujur, tetapi jedanya terlalu panjang.|
 darmo|Sutrisno Hadi|61|Yogyakarta|Ketoprak, 30 tahun|4.7|5|ya|Baris "Namanya takut" langsung membuat diam.|Setuju. Tidak perlu banyak arahan.
 darmo|Bambang Suharjo|57|Semarang|Teater, 15 tahun|4.0|4|mungkin|Hangat, tetapi terlalu cepat.|Humornya sudah kering, bagus.
 darmo|Joko Santosa|52|Jakarta|FTV, 12 judul|3.1|3||Terlalu dibuat sedih.|
-darmo|Agus Wardoyo|64|Solo|Belum ada, pensiunan guru|3.8|1|||
+darmo|Agus Wardoyo|64|Solo|Belum ada, pensiunan guru|3.8|1||Tidak terasa berakting. Itu bagus.|Pelafalan perlu dilatih.
 tegar|Rafi Mahendra|12|Yogyakarta|Teater sekolah|4.4|3|ya|Sangat yakin dengan jadwalnya. Pas.|Natural, tidak meniru orang dewasa.
 tegar|Dimas Prayoga|11|Bekasi|Iklan, 2 kali|3.3|3||Terlihat menghafal.|Coba tanpa naskah.
-tegar|Gilang Saputra|13|Magelang|Belum ada|3.6|1|||
+tegar|Gilang Saputra|13|Magelang|Belum ada|3.6|1||Percaya diri, sedikit terburu-buru.|
 nia|Tiara Maharani|23|Jakarta|Komedi tunggal, 2 tahun|4.5|6|ya|Temponya tepat, paniknya lucu.|Improvisasi kecilnya bagus.
 nia|Salsa Nabila|21|Depok|Konten video, 3 tahun|3.8|6|mungkin|Segar, pelafalan perlu dijaga.|Cocok kalau tokohnya lebih muda.
 nia|Rani Oktaviani|27|Bandung|Improvisasi, 4 tahun|4.2|5|ya|Reaksi "Ibu sudah baca juga?" terbaik.|Waktu komedinya matang.
 nia|Vina Anggraeni|25|Tangerang|Belum ada|2.8|5|tidak|Paniknya datar.|Terlalu pelan.
-nia|Citra Permata|24|Jakarta|Serial web, 1 judul|3.6|2|||
-nia|Mega Puspita|22|Bogor|Teater kampus|3.4|0|||
+nia|Citra Permata|24|Jakarta|Serial web, 1 judul|3.6|2||Paniknya pas, akhirnya kurang.|
+nia|Mega Puspita|22|Bogor|Teater kampus|3.4|0||Lucu saat diam. Coba tempo lebih cepat.|
 bima|Hendra Kurniawan|42|Jakarta|FTV, 20 judul|4.1|12|mungkin|Lucu, tetapi sadar bahwa dirinya lucu.|Pilihan kedua.
 bima|Yoga Pramudya|39|Bandung|Teater, 10 tahun|4.6|11|ya|Tulus sekali. Kalimat permen menang.|Ini Pak Bima.
 bima|Fajar Nugroho|37|Surabaya|Iklan, 5 kali|3.0|10|tidak|Terlalu galak.|Kurang tulus.`;
