@@ -7,11 +7,11 @@
 <title>Lakon</title>
 <meta name="description" content="Audisi video dari satu tautan: aktor berlatih dan merekam dengan teks berjalan, tim casting menilai dengan kriteria yang sama.">
 <style>
-/* TB style: black/#1a1a1a or white/#f5f5f5, teal accent outline buttons, Libre Franklin only */
-:root{color-scheme:dark;--canvas:#000;--surface:#1a1a1a;--raised:#292929;--track:#414141;--line:#292929;--line2:#414141;--text:#e5e5e5;--strong:#fff;--muted:#9a9a9a;--accent:#53a6a2;--asoft:rgba(83,166,162,.2);--danger:#e8736b;--dsoft:rgba(198,58,50,.22);--warn:#d9b52a;--wsoft:rgba(198,167,14,.2);--nsoft:rgba(255,255,255,.08);--up:#4cc061;--usoft:rgba(35,134,50,.25);
---h-grey:#9a9a9a;--h-blue:#6fb0f0;--h-orange:#e0a24a;--h-indigo:#9897f0;--h-purple:#c88be6;--h-green:#4cc061;--h-red:#e8736b}
-.light{color-scheme:light;--canvas:#fff;--surface:#f5f5f5;--raised:#fff;--track:#e5e5e5;--line:#e5e5e5;--line2:#d2d2d4;--text:#1a1a1a;--strong:#000;--muted:#5e5e5e;--accent:#2b7b77;--asoft:rgba(83,166,162,.18);--danger:#b3322b;--dsoft:rgba(198,58,50,.12);--warn:#7d6300;--wsoft:rgba(198,167,14,.18);--nsoft:rgba(0,0,0,.06);--up:#1f7f2e;--usoft:rgba(35,134,50,.14);
---h-grey:#616163;--h-blue:#0c5eb0;--h-orange:#8b580a;--h-indigo:#4d4cb3;--h-purple:#8441a5;--h-green:#1e722b;--h-red:#aa322b}
+/* TB style: black/#1a1a1a or white/#f5f5f5, orange accent outline buttons, Libre Franklin only */
+:root{color-scheme:dark;--canvas:#000;--surface:#1a1a1a;--raised:#292929;--track:#414141;--line:#292929;--line2:#414141;--text:#e5e5e5;--strong:#fff;--muted:#9a9a9a;--accent:#f58020;--asoft:rgba(245,128,32,.2);--danger:#f27084;--dsoft:rgba(214,40,80,.22);--warn:#e6c832;--wsoft:rgba(214,190,20,.2);--nsoft:rgba(255,255,255,.08);--up:#4cc061;--usoft:rgba(35,134,50,.25);
+--h-grey:#9a9a9a;--h-blue:#6fb0f0;--h-orange:#e6c832;--h-indigo:#9897f0;--h-purple:#c88be6;--h-green:#4cc061;--h-red:#f27084}
+.light{color-scheme:light;--canvas:#fff;--surface:#f5f5f5;--raised:#fff;--track:#e5e5e5;--line:#e5e5e5;--line2:#d2d2d4;--text:#1a1a1a;--strong:#000;--muted:#5e5e5e;--accent:#a84b00;--asoft:rgba(245,128,32,.18);--danger:#b0153f;--dsoft:rgba(214,40,80,.12);--warn:#6b5900;--wsoft:rgba(214,190,20,.18);--nsoft:rgba(0,0,0,.06);--up:#1f7f2e;--usoft:rgba(35,134,50,.14);
+--h-grey:#616163;--h-blue:#0c5eb0;--h-orange:#6b5900;--h-indigo:#4d4cb3;--h-purple:#8441a5;--h-green:#1e722b;--h-red:#b0153f}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--canvas);color:var(--text);font:15px/1.45 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -245,7 +245,7 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 .modes{min-height:50px;grid-template-columns:1fr 1fr 1fr}.modes a{display:grid;place-items:center;min-height:44px;padding:0 10px;color:#fff;text-decoration:none;font-weight:500;font-size:15px}.modes a:hover{color:var(--gold)}.modes b{color:var(--gold);font-size:15px}#cnt{font-size:13px;text-decoration:underline;text-underline-offset:3px}
 .stage :focus-visible,.nx_ :focus-visible{outline-color:#fff}
 .count{position:absolute;inset:0;z-index:5;display:grid;place-items:center;font-size:120px;font-weight:800;pointer-events:none;text-shadow:0 0 24px #000}.live{position:absolute;bottom:222px;left:50%;transform:translateX(-50%);z-index:4;display:flex;gap:8px;align-items:center;padding:5px 14px;border-radius:30px;background:rgba(0,0,0,.75);font-weight:700;font-size:13px;white-space:nowrap}.live i{width:10px;height:10px;border-radius:50%;background:#ff5a50}
-.rvw{grid-template-rows:minmax(0,1fr) auto;background:#0b0b0b}.rvw .cap{padding-right:20px}.nx_{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px calc(14px + env(safe-area-inset-bottom));background:#0b0b0b;color:#cfcfcf;font-size:13px}.nx_ .btn{border-radius:22px;color:#7fcac6;border-color:#7fcac6}.nx_ .btn.q{color:#fff;border-color:#777}.nx_ .btn:disabled{color:#888}
+.rvw{grid-template-rows:minmax(0,1fr) auto;background:#0b0b0b}.rvw .cap{padding-right:20px}.nx_{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px calc(14px + env(safe-area-inset-bottom));background:#0b0b0b;color:#cfcfcf;font-size:13px}.nx_ .btn{border-radius:22px;color:#ffb066;border-color:#ffb066}.nx_ .btn.q{color:#fff;border-color:#777}.nx_ .btn:disabled{color:#888}
 @media(min-width:1000px){.cam{grid-template-columns:minmax(0,1fr) 400px}.cs{display:flex;flex-direction:column;gap:18px;padding:28px 24px;overflow-y:auto;background:var(--canvas);border-left:1px solid var(--line);grid-column:2;grid-row:1/-1}.cam .stage{grid-row:1}.cam .cf .cbt[data-act=teks]{visibility:hidden}.prompt .now{font-size:26px}.prompt,.cap{max-width:860px;margin:0 auto;width:100%}.rek .prompt,.prac .prompt{max-width:none;padding-inline:max(24px,calc(50% - 400px))}.rvw .ft{padding-inline:max(0px,calc(50% - 420px))}}
 .lines .cur{background:var(--asoft);box-shadow:0 0 0 7px var(--asoft);border-radius:3px}
 /* choose a take and send */
